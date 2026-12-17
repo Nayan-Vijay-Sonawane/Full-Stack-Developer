@@ -1,2 +1,9 @@
 Master JavaScript - 
 
+JavaScript foundation : 
+    1. Variables 
+    2. Data types and type conversion
+    3. Operators and Comparisons
+    4. Conditional Statements
+    5. Loops
+    6. Functions and arrow functions
