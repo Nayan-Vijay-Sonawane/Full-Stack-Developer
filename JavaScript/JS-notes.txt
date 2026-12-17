@@ -1,9 +1,47 @@
 Master JavaScript - 
 
-JavaScript foundation : 
+Phase 1 - JavaScript foundation : 
     1. Variables 
     2. Data types and type conversion
     3. Operators and Comparisons
     4. Conditional Statements
     5. Loops
     6. Functions and arrow functions
+    7. Arrays and Objects
+    8. Array methods: map, filter, reduce, find
+    9. Basic DOM manipulation
+    10. Events and event listeners
+    
+Phase 2 - JavaScript Core Concepts
+    11. Execution Context
+    12. Call Stack
+    13. Hoisting
+    14. Scope: Global, Function, Block 
+    15. Lexical Environment
+    16. Closures
+    17. this keyword
+    18. Prototypes and Inheritance
+
+Phase 3 - Asynchronous JavaScript
+    19. Callback Functions
+    20. Promises
+    21. Async/Await
+    22. Event Loops
+    23. Microtasks and Macrotasks
+    24. Event Delegation
+    25. Event Bubbling and Captring
+
+Phase 4 - Advanced JavaScript
+    26. Higher-Order Functions
+    27. Debouncing and Throttling
+    28. Shallow vs Deep Copy
+    29. Call, Apply and Bind
+    30. Currying
+    31. Memoization
+    32. Garbage Collection
+    33. Memory Management 
+    34. CommonJS and ES Module
+    35.
+    36.
+    37.
+    38.
