@@ -40,8 +40,8 @@ Phase 4 - Advanced JavaScript
     31. Memoization
     32. Garbage Collection
     33. Memory Management 
-    34. CommonJS and ES Module
-    35.
-    36.
-    37.
-    38.
+    34. CommonJS and ES Modules
+    35. Map, Set, WeakMap, WeakSet
+    36. Iterators and Generators
+    37. Error Handling
+    38. Strict Mode
